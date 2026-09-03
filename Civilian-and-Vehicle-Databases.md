@@ -5,6 +5,8 @@ The MCPD indexes over **1,000 active citizens** across the city sectors.
 - **Civilian Number (`#CIV-XXXXXXXX`):** Unique 8-digit government tracking number.
 - **National ID (`CID-XXXXXX`):** Municipal biometric identification code.
 - **Municipal Standing:** Categorized as `Innocent`, `Suspicious`, `Wanted`, `Arrested`, `Escaped`, or `Deceased`.
+- **Gender Identity:** Explicit tracking of Male, Female, Transgender, Non-Binary, or Genderfluid.
+- **Terminal IP (TBMG Grid):** Procedurally generated terminal IPs. Note: All terminal IPs Geo-Trace offshore to the **Gulf of TBMG** where the grid is hosted.
 - **Dossier Management:** Dispatchers can inspect criminal records, cybernetic implants, residential sectors, and execute warrants.
 
 ---

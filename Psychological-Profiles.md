@@ -43,3 +43,7 @@ Every officer in the MCPD has a unique psychological profile assigned during CAD
 ### 10. 👁️ Paranoid
 - **Behavior:** Convinced that shadow entities and civilians are plotting against them.
 - **Traits:** Draws service weapons on garbage cans, streetlamps, and weather anomalies.
+
+### 11. 💅 Fabulous (Rare: 2% Spawn Chance)
+- **Behavior:** Flamboyant, highly fashionable, and totally unhinged LGBTQ+ recruits.
+- **Traits:** Focuses on their cute uniform skirts and purple socks during shootouts. Frequently calls dispatch 'bestie' and refers to themselves as a 'good boy'. Causes regular officers to complain over the radio about them.
