@@ -1,7 +1,7 @@
 # 🗄️ Civilian & Vehicle Databases
 
 ## 👥 Megacity Citizen Registry
-The MCPD indexes over **1,000 active citizens** across the city sectors.
+The MCPD indexes over **5,000 active citizens** across the city sectors.
 - **Civilian Number (`#CIV-XXXXXXXX`):** Unique 8-digit government tracking number.
 - **National ID (`CID-XXXXXX`):** Municipal biometric identification code.
 - **Municipal Standing:** Categorized as `Innocent`, `Suspicious`, `Wanted`, `Arrested`, `Escaped`, or `Deceased`.
