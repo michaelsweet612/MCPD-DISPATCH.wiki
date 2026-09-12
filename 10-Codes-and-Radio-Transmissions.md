@@ -71,3 +71,12 @@ When a suspect is neutralized or arrested, the system generates a **full-length 
 - Suspect disposition (booking info or cause of death)
 - Officer conduct review and IA findings (always dismissed)
 - Reports can be **downloaded as .txt files** to your physical device via the DOWNLOAD button.
+
+
+## 🗣️ Text-To-Speech Dispatch Alerts (v2.73+)
+Whenever a new priority call drops into the system, an automated robotic female dispatch voice will read out the call details over your computer's audio. The system announces the sector, the crime, the required number of units, and the 15-point corporate bonus for engaging the call.
+
+## 💬 Dynamic Banter & Insults (v2.73+)
+Added thousands of new dynamic conversation permutations to the radio system:
+- **Compliments:** Officers will randomly praise each other's uniforms, boots, and tactical gear, frequently calling each other 'good boy' or praising their superiors.
+- **Sergeant Insults:** There is a 30% chance a banter sequence turns hostile. An officer will openly insult a Sergeant (e.g. 'Sgt. Harrison is completely useless'). The Sergeant will reply: 'Hey, you know why I'm better than you? Because I outrank you.' The officer will then give up: 'I'm not going to continue with this.'
