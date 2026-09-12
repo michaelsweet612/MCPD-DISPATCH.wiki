@@ -1,12 +1,17 @@
 # 🗄️ Civilian & Vehicle Databases
 
 ## 👥 Megacity Citizen Registry
-The MCPD indexes over **5,000 active citizens** across the city sectors.
+The MCPD indexes over **5,000 active citizens** across the city sectors. The Citizens tab uses **lazy-loaded pagination** — only 10 citizens render at a time, with a **LOAD MORE** button to load 10 more at a time for zero lag.
+
 - **Civilian Number (`#CIV-XXXXXXXX`):** Unique 8-digit government tracking number.
 - **National ID (`CID-XXXXXX`):** Municipal biometric identification code.
 - **Municipal Standing:** Categorized as `Innocent`, `Suspicious`, `Wanted`, `Arrested`, `Escaped`, or `Deceased`.
-- **Gender Identity:** Explicit tracking of Male, Female, Transgender, Non-Binary, or Genderfluid.
-- **Terminal IP (TBMG Grid):** Procedurally generated terminal IPs. Note: All terminal IPs Geo-Trace offshore to the **Gulf of TBMG** where the grid is hosted.
+- **Gender Identity:** Explicit tracking including `Human`, `Seps`, `Over The Gone`, `Unidentified Species`, and the ultra-rare **1% chance** `Unidentified Gender`.
+- **Marital Status:** Tracked as `Single`, `Married`, `Divorced`, `Widowed`, `Married (Corporate Arranged)`, `Legally Separated`, or `Complicated`.
+- **Net Worth (NTND):** Every citizen has a procedurally generated net worth in the official **TBMG Trust Nation (NTND)** currency. Distribution: 2% ultra-rich (100M+), 8% wealthy (10M-99M), 30% middle class (1M-9M), 35% working class (100K-999K), 25% poverty. Rich citizens (10M+) are highlighted in green.
+- **Status / Occupation:** Citizens are assigned procedurally generated job titles from over **136,000+ combinations** (e.g. "Corporate Data Analyst", "Synthetic Spaghetti Wrangler", "Black-Market Biomass Scrapper"). 15% chance of being `Unemployed`.
+- **Terminal IP (TBMG Grid):** Procedurally generated zero-padded terminal IPs (e.g. `005.412.091.992`). All Geo-Trace offshore to the **Gulf of TBMG**.
+- **Execution Licenses:** Citizens can hold up to **58 different classes**, ranging from Class 1 all the way up to the terrifying **Class 115 Total Annihilation Execution Permit**.
 - **Dossier Management:** Dispatchers can inspect criminal records, cybernetic implants, residential sectors, and execute warrants.
 
 ---
@@ -42,5 +47,5 @@ Dispatchers can search business names, residences, or addresses to run health an
 ---
 
 ## ⭐ VIP Citizen Records
-- **Donald John Trump:** `#CIV-45472024` — Automatically spawned as **Wanted** ($900,000 bounty); drives a *Cadillack Escalation 24K-Gold Hover-Limo*; insurance listed as *EXPIRED (Refused to Pay Premium)*.
-- **Jeffrey Edward Epstein:** `#CIV-00000000` — Status **Deceased** (*"Did not kill himself"*); vehicle listed as *Mercedez-Bends Submersible Ghost-Glider*; insurance *TERMINATED POST-MORTEM*.
+- **Donald John Trump:** `#CIV-45472024` — Automatically spawned as **Wanted** ($900,000 bounty); Net Worth: 999,999,999 NTND; Job: Former President / Real Estate Mogul; drives a *Cadillack Escalation 24K-Gold Hover-Limo*.
+- **Jeffrey Edward Epstein:** `#CIV-00000000` — Status **Deceased** (*"Did not kill himself"*); Net Worth: 500,000,000 NTND; Job: Financier / Deceased; vehicle listed as *Mercedez-Bends Submersible Ghost-Glider*.

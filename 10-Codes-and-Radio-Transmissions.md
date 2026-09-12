@@ -20,12 +20,54 @@
 
 ---
 
-## 📸 Image Analyzer Attachment System
+## 🚨 Panic System (v2.68+)
+- Officers randomly hit their **10-99 Panic Button** during patrol.
+- When an officer takes fire ("SHOTS FIRED!"), there is a **40% chance** they slam their panic button.
+- Up to **3 simultaneous panics** can fire at once.
+- Panics **auto-resolve after 15-30 seconds** as a backup unit arrives on scene.
+
+---
+
+## 📸 Advanced Image Analyzer (v2.70+)
 Dispatchers can click the **`+` Upload Button** in the chat bar to attach images from their local computer:
-- The offline `imageAnalyzer.js` system analyzes filenames for keywords (e.g. *dog, suspect, nsfw*).
-- Patrol units transmit procedural, unhinged reactions across the secure channel based on the image content.
+- The offline `imageAnalyzer.js` system detects **15 keyword categories** from filenames including: weapons, vehicles, suspects, crime scenes, animals, food, selfies, memes, landscapes, screenshots, maps, dark/creepy images, people, inappropriate content, and generic.
+- Each category has **8 unique reactions**, plus 25 generic fallbacks — totaling **120+ unique officer responses**.
+- **40% chance** a second officer chimes in with their own take.
+- **15% chance** a third officer adds something completely off-topic (usually about their wife).
+
+---
+
+## 🩸 Corrupt Officer Chatter (v2.65+)
+Officers will openly brag about killing suspects for massive corporate bounties on the public radio channel:
+- *"Hell yeah, just zeroed a suspect. Corporate is gonna pay me 50 billion NTND for this one."*
+- *"Target neutralized. Invoice sent to Corporate. I love this job."*
+
+## 🚨 Internal Affairs Arguments (v2.67+)
+When a corrupt officer brags about a kill, a **5-part argument sequence** triggers:
+1. **Officer** brags about the kill.
+2. **Internal Affairs** scolds them ("These actions reflect our entire force!").
+3. **Officer** refuses ("Hell no, I get paid 2 billion NTND to do this.").
+4. **IA** weakly responds ("Well you can't do that, we don't like it.").
+5. **Officer** shuts them down ("What are you going to do, idiot?").
+
+Over **100,000 unique argument permutations**. Nothing ever happens to the officer.
 
 ---
 
 ## 📻 Transmissions Engine
-Driven by `transmissions.js`, officers feature hundreds of dynamic radio voice lines ranging from standard callouts to chaotic existential dread (e.g. *"Dispatch, I'm eating the evidence. It tastes like purple."*, *"I just arrested a stop sign for resisting"*).
+Driven by `transmissions.js`, officers feature over **1,000+ dynamic radio voice lines** including:
+- Standard patrol chatter and 10-code callouts
+- Multi-suspect Main City pursuit reports with dynamic sector numbers
+- Wife complaints and spouse surveillance requests
+- Complete unhinged nonsense (e.g. *"I am requesting permission to arrest the concept of time."*)
+- Corporate bounty bragging after kills
+
+## 📄 Incident Report System (v2.69+)
+When a suspect is neutralized or arrested, the system generates a **full-length official MCPD document** including:
+- Case number, precinct, district, sector, date/time
+- Multi-paragraph incident narrative (3 lethal variants, 3 non-lethal variants)
+- Evidence manifest (5-12 randomized items with serial numbers)
+- Civilian impact assessment (witnesses, injuries, property damage in NTND)
+- Suspect disposition (booking info or cause of death)
+- Officer conduct review and IA findings (always dismissed)
+- Reports can be **downloaded as .txt files** to your physical device via the DOWNLOAD button.
