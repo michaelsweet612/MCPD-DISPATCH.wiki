@@ -23,3 +23,5 @@
 ---
 
 🚀 **[Launch Terminal](https://michaelsweet612.github.io/MCPD-DISPATCH/)**
+
+* [TBMG Lore Database](TBMG-Lore-Database)
